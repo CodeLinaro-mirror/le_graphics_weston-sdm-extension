@@ -19,13 +19,6 @@ option(
 )
 
 option(
-	'enable-pm-dbus',
-	type: 'boolean',
-	value: false,
-	description: 'Enable pm dbus'
-)
-
-option(
 	'enable-pm-snservice',
 	type: 'boolean',
 	value: false,
